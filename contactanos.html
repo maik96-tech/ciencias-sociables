@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscripciones y Postulación - Ciencias Sociales UC</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar" aria-label="Navegación principal del sitio institucional">
+            <a class="navbar-brand" href="index.html">Ciencias Sociales</a>
+            <ul class="navbar-nav">
+                <li><a class="nav-link" href="index.html">Inicio</a></li>
+                <li><a class="nav-link" href="servicios.html">Malla Curricular</a></li>
+                <li><a class="nav-link active" aria-current="page" href="contactanos.html">Inscripciones</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container my-5 d-flex flex-column align-items-center">
+        <div class="text-center mb-4 w-100" style="max-width: 550px;">
+            <h1 class="fw-bold mb-1" style="color: #111827; font-size: 1.8rem;">Ficha de Inscripción Web</h1>
+            <p class="text-muted" style="font-size: 0.95rem;">Complete sus datos informativos para iniciar el proceso de postulación y admisión.</p>
+        </div>
+
+        <form id="formSoporte" class="card-registro w-100" style="max-width: 550px;" novalidate>
+            <div class="mb-4">
+                <label for="nombre" class="form-label">Nombre y Apellidos del Postulante</label>
+                <input type="text" class="form-control" id="nombre" placeholder="Ej. Carlos Augusto Mendoza Ramos">
+                <div id="errorNombre" class="text-danger small mt-1 d-none" role="alert">El nombre completo debe registrar un mínimo de 3 letras.</div>
+            </div>
+
+            <div class="mb-4">
+                <label for="correo" class="form-label">Correo Electrónico de Contacto</label>
+                <input type="email" class="form-control" id="correo" placeholder="nombre@correo.com">
+                <div id="errorCorreo" class="text-danger small mt-1 d-none" role="alert">Ingresa un formato de correo electrónico institucional o personal válido.</div>
+            </div>
+
+            <div class="mb-4">
+                <label for="dispositivo" class="form-label">Sede Universitaria de Postulación</label>
+                <select class="form-select" id="dispositivo">
+                    <option value="" selected disabled>Selecciona una sede...</option>
+                    <option value="huancayo">Sede Huancayo</option>
+                    <option value="lima">Sede Lima (Arequipa / Los Olivos)</option>
+                    <option value="arequipa">Sede Arequipa</option>
+                    <option value="distancia">Modalidad a Distancia (Virtual)</option>
+                </select>
+                <div id="errorDispositivo" class="text-danger small mt-1 d-none" role="alert">Por favor, seleccione una sede o modalidad válida para procesar el trámite.</div>
+            </div>
+
+            <div class="mb-4">
+                <label for="falla" class="form-label">Perfil de Interés u Objetivos Profesionales</label>
+                <textarea class="form-control" id="falla" rows="4" placeholder="Describa brevemente sus motivaciones académicas para ingresar a la facultad..."></textarea>
+                <div id="errorFalla" class="text-danger small mt-1 d-none" role="alert">Este campo requiere una breve descripción de sus objetivos (mínimo 10 caracteres).</div>
+            </div>
+
+            <div class="mt-2">
+                <button type="submit" class="btn btn-procesar w-100 py-2 fw-bold">Procesar Envío de Postulación</button>
+            </div>
+        </form>
+    </main>
+
+    <footer style="background-color: #2C4C5C; color: white; text-align: center; padding: 1rem 0; margin-top: auto; font-family: sans-serif; font-size: 0.875rem; border-top: 2px solid #F3E308;">
+        <p style="margin: 0;">&copy; 2026 Facultad de Ciencias Sociales - Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/validacion.js"></script>
+</body>
+</html>
